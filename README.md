@@ -44,11 +44,6 @@ Estudante de Análise e Desenvolvimento de Sistemas na UNIFECAF, com foco em Des
   <img src="https://skillicons.dev/icons?i=python,flask,mysql,sqlite,js,html,css,git,github,vscode&perline=5"/>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white"/>
-</p>
 
 ---
 
