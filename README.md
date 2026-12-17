@@ -1,56 +1,102 @@
-Olá, eu sou Thiago Matheus 👋  
 
-Desenvolvedor Back-end em formação
+<h1 align="center">Olá, eu sou Thiago Matheus 👋</h1>
 
-🚀 Desenvolvendo aplicações com Python, SQL e tecnologias web.
+<h3 align="center">
+Software Developer | Backend | ADS Student
+</h3>
 
-Tenho interesse em desenvolvimento de software, bancos de dados e boas práticas de programação. Meu objetivo é criar projetos que resolvam problemas reais e evoluir constantemente como desenvolvedor.
+<p align="center">
+  <a href="https://github.com/thiagosilva80">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=58A6FF&center=true&vCenter=true&width=450&lines=Backend+Developer;Python+%7C+Flask+%7C+SQL;Software+Development;Always+Learning" alt="Typing SVG" />
+  </a>
+</p>
 
+<p align="center">
+  <a href="https://linkedin.com/in/thiago-matheus-a689ba3b1">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://thiagosilva80.github.io/thiagosilva-dev.portifolio/">
+    <img src="https://img.shields.io/badge/Portfólio-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="mailto:thiagomatheus4033@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
 
-### 💻 Tecnologias e Ferramentas
+---
 
-**Linguagens e Front-end**
+## 👨‍💻 Sobre mim
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
+Estudante de Análise e Desenvolvimento de Sistemas na UNIFECAF, com foco em Desenvolvimento de Software e Backend.
 
-**Back-end e Banco de Dados**
+- 🎓 Cursando Análise e Desenvolvimento de Sistemas.
+- 💻 Desenvolvendo aplicações com Python, Flask e SQL.
+- 📊 Interesse em bancos de dados, automação e análise de dados.
+- ☁️ Explorando Cloud Computing e arquitetura de sistemas.
+- 🚀 Desenvolvendo projetos aplicáveis ao mundo real.
+- 🎯 Em busca da primeira oportunidade de estágio em TI.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+---
 
-**Ferramentas e Deploy**
+## 🛠️ Tecnologias e ferramentas
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
-![Render](https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white)
-  
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,flask,mysql,sqlite,js,html,css,git,github,vscode&perline=5"/>
+</p>
 
-📂 Projetos  
-No meu GitHub você encontrará projetos desenvolvidos durante meus estudos, incluindo:  
-- Exercícios de lógica em Python – práticas diárias para consolidar aprendizado    
-- Projetos com banco de dados – criação, consultas e manipulação de dados usando SQL  
-- Desafios e práticas de programação – para evoluir na resolução de problemas  
+<p align="center">
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white"/>
+</p>
 
-🎯 Objetivos  
-- Conseguir minha primeira oportunidade profissional em desenvolvimento   
-- Criar projetos completos e aplicáveis no mundo real  
+---
 
- 📈 Status de aprendizado  
-- 🐍 Python – aprendendo fundamentos e lógica  
-- 🌐 HTML, CSS, JavaScript – criando páginas simples e interativas  
-- 🗄️ Banco de Dados (SQL) – aprendendo modelagem, consultas e integração com sistemas  
-- 🔧 Git e GitHub – versionamento de código e controle de projetos  
-- 🧠 Lógica de programação – foco na resolução de problemas  
+## 🚀 Projetos em destaque
 
-🤝 Contato  
-- 🔗 LinkedIn: https://linkedin.com/in/thiago-matheus-a689ba3b1
-- 🔗 Gmail: thiagomatheus4033@gmail.com
+| Projeto | Descrição | Tecnologias |
+| :--- | :--- | :--- |
+| 📦 **StockMaster** | Sistema de gestão de estoque e análise de dados | Python, Flask, SQLite, Power BI |
+| 🖥️ **ComputerLab** | Simulador educacional de arquitetura de computadores, em desenvolvimento | Python, Flask, JavaScript |
+| 💰 **GranaFlow** | Plataforma de gerenciamento financeiro | Desenvolvimento Web |
+| 🤖 **AtendeAI** | Sistema de atendimento e automação | Python, Flask, SQLite |
+| 🌐 **DG Higienização** | Projeto web para uma empresa de higienização | Desenvolvimento Web |
 
-Estou aberto a networking, dicas de aprendizado e oportunidades na área de desenvolvimento.
-EOF
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=thiagosilva80&show_icons=true&theme=github_dark&hide_border=true"/>
+  <img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thiagosilva80&layout=compact&theme=github_dark&hide_border=true"/>
+</p>
+
+---
+
+## 🔥 Contribution Streak
+
+<p align="center">
+  <img width="85%" src="https://streak-stats.demolab.com?user=thiagosilva80&theme=github-dark-blue&hide_border=true"/>
+</p>
+
+---
+
+## 📈 Contribution Graph
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=thiagosilva80&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area=true&hide_border=true"/>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=thiagosilva80&color=blue&style=for-the-badge&label=PROFILE+VIEWS"/>
+</p>
+
+<p align="center">
+  <i>Transformando conhecimento em soluções através da tecnologia.</i>
+</p>
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=120&section=footer"/>
+</p>
